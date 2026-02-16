@@ -1,0 +1,48 @@
+{
+  "name": "abanda",
+  "private": false,
+  "version": "1.0.8",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "url": "https://github.com/enguidanos-soluciones-web/abanda"
+  },
+  "author": {
+    "name": "Cristian A. Enguídanos Nebot",
+    "url": "https://github.com/enguidanos-soluciones-web"
+  },
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/abanda.umd.cjs",
+  "module": "./dist/abanda.js",
+  "exports": {
+    ".": {
+      "import": "./dist/abanda.js",
+      "require": "./dist/abanda.umd.cjs"
+    }
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest"
+  },
+  "devDependencies": {
+    "@types/node": "25.2.3",
+    "typescript": "5.9.3",
+    "vite": "7.3.1",
+    "vitest": "4.0.18"
+  },
+  "keywords": [
+    "fetch",
+    "http",
+    "testing",
+    "mock",
+    "interceptor",
+    "backlist",
+    "headers",
+    "global",
+    "network"
+  ]
+}
