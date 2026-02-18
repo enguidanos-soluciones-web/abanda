@@ -1,7 +1,7 @@
 {
   "name": "abanda",
   "private": false,
-  "version": "1.0.8",
+  "version": "1.0.9",
   "type": "module",
   "license": "MIT",
   "repository": {
@@ -16,10 +16,17 @@
   ],
   "main": "./dist/abanda.umd.cjs",
   "module": "./dist/abanda.js",
+  "types": "./dist/abanda.d.ts",
   "exports": {
     ".": {
-      "import": "./dist/abanda.js",
-      "require": "./dist/abanda.umd.cjs"
+      "import": {
+        "types": "./dist/abanda.d.ts",
+        "default": "./dist/abanda.js"
+      },
+      "require": {
+        "types": "./dist/abanda.d.cts",
+        "default": "./dist/abanda.umd.cjs"
+      }
     }
   },
   "scripts": {
@@ -32,6 +39,7 @@
     "@types/node": "25.2.3",
     "typescript": "5.9.3",
     "vite": "7.3.1",
+    "vite-plugin-dts": "4.5.4",
     "vitest": "4.0.18"
   },
   "keywords": [
